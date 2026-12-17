@@ -269,7 +269,7 @@ header .btn{min-height:44px;padding:0 22px;font-size:15px}
 <section id="hoi-dap">
   <div class="w">
     <h2>Câu hỏi <em>thường gặp</em></h2>
-    <p class="lead">Cần thêm thông tin? Gọi hotline 0914 888 678.</p>
+    <p class="lead">Cần thêm thông tin? Gọi hotline 0362 688 678.</p>
     <div class="faq" id="faq"></div>
   </div>
 </section>
@@ -308,7 +308,7 @@ footer b{color:#fff}
 </style>
 <footer><div class="w">
   <img src="img/logo.webp" alt="ViAI" width="108" height="36">
-  <div>Hotline: <b>0914 888 678</b> · Website: <b>viai.vn</b></div>
+  <div>Hotline: <b>0362 688 678</b> · Website: <b>viai.vn</b></div>
   <div>© 2026 ViAI – AI Agent for SMEs</div>
 </div></footer>
 <div class="sticky"><div><b>Làm chủ AI – Affiliate 2027</b><br>20:00 · Thứ Sáu 18/12 · Zoom</div><a class="btn" href="#dang-ky">Giữ chỗ</a></div>
@@ -328,7 +328,7 @@ document.getElementById('who').innerHTML=who.map(([a,b])=>`<div><b>${a}</b><p>${
 const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="#F36B1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const info=[[ic('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),'Thời gian','20:00'],[ic('<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>'),'Ngày','Thứ Sáu, 18/12/2026'],[ic('<rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 11l5-3v8l-5-3z"/>'),'Hình thức','Online qua Zoom'],[ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.5 3.5 5.2"/>'),'Đối tượng','Khách hàng ViAI']];
 document.getElementById('info').innerHTML=info.map(([i,k,v])=>`<div>${i}<span>${k}</span><b>${v}</b></div>`).join('');
-const faq=[['Ai có thể tham gia?','Chương trình dành cho khách hàng ViAI đang làm hoặc chuẩn bị làm affiliate, và các chủ shop, nhà bán hàng muốn bán hàng bằng video ngắn, livestream.'],['Chương trình diễn ra khi nào, ở đâu?','20:00, Thứ Sáu ngày 18/12/2026, trực tuyến qua Zoom. Bạn tham gia được bằng máy tính hoặc điện thoại.'],['Khi nào tôi nhận được link tham dự?','Sau khi đăng ký, Ban tổ chức sẽ gửi link Zoom cho bạn trước giờ diễn ra chương trình.'],['Tôi cần chuẩn bị gì?','Một thiết bị đã cài Zoom, mạng ổn định và những câu hỏi bạn muốn diễn giả giải đáp.'],['Cần hỗ trợ thì liên hệ ở đâu?','Bạn gọi hotline 0914 888 678.']];
+const faq=[['Ai có thể tham gia?','Chương trình dành cho khách hàng ViAI đang làm hoặc chuẩn bị làm affiliate, và các chủ shop, nhà bán hàng muốn bán hàng bằng video ngắn, livestream.'],['Chương trình diễn ra khi nào, ở đâu?','20:00, Thứ Sáu ngày 18/12/2026, trực tuyến qua Zoom. Bạn tham gia được bằng máy tính hoặc điện thoại.'],['Khi nào tôi nhận được link tham dự?','Sau khi đăng ký, Ban tổ chức sẽ gửi link Zoom cho bạn trước giờ diễn ra chương trình.'],['Tôi cần chuẩn bị gì?','Một thiết bị đã cài Zoom, mạng ổn định và những câu hỏi bạn muốn diễn giả giải đáp.'],['Cần hỗ trợ thì liên hệ ở đâu?','Bạn gọi hotline 0362 688 678.']];
 document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 // Nút đăng ký: mở form Lark, giữ UTM
 if(REG_URL){const u=new URL(REG_URL);new URLSearchParams(location.search).forEach((v,k)=>{if(k.startsWith('utm_'))u.searchParams.set(k,v)});document.querySelectorAll('a.btn').forEach(b=>{b.href=u.toString();b.target='_blank';b.rel='noopener';b.addEventListener('click',()=>{try{window.gtag&&gtag('event','generate_lead');window.fbq&&fbq('track','Lead')}catch(e){}})})}
